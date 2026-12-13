@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/0079-word-search) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/0075-sort-colors) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/malohatra/LEETCODE_PROBLEMS/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
